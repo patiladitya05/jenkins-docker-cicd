@@ -86,6 +86,25 @@ docker ps
 
 ---
 
+## Screenshots
+
+### 1. AWS EC2 Instance & Security Group
+![AWS EC2 Instance](screenshots/AWS-EC2-instance.png)
+
+### 2. Jenkins Pipeline Stage View
+![Jenkins Pipeline](screenshots/Jenkins-pipeline.png)
+
+### 3. Docker Hub Repository
+![Docker Hub](screenshots/docker-hub.png)
+
+### 4. Live Application (Initial Deployment)
+![Live App v1](screenshots/live-app-v1.png)
+
+### 5. Live Application (After Automated CI/CD Update)
+![Live App v2](screenshots/live-app-v2.png)
+
+---
+
 ## Author
 - **GitHub:** [@patiladitya05](https://github.com/patiladitya05)
 - **Docker Hub:** [adityadckr](https://hub.docker.com/u/adityadckr)

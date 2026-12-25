@@ -1,6 +1,6 @@
 # Automated CI/CD Pipeline Using Jenkins and Docker
 
-An end-to-end automated CI/CD pipeline that builds, containerizes, publishes, and deploys a web application using **Jenkins**, **Docker**, **Docker Hub**, and **GitHub** on **Ubuntu/Linux**.
+An end-to-end automated CI/CD pipeline that builds, containerizes, publishes, and deploys a web application using **Jenkins**, **Docker**, **Docker Hub**, and **GitHub** on **Linux**.
 
 ---
 
@@ -10,7 +10,7 @@ Whenever new code is pushed to GitHub, Jenkins automatically detects the change,
 
 ### Workflow
 1. Developer pushes application code to GitHub.
-2. Jenkins automatically detects the change (via GitHub Webhook or Poll SCM).
+2. Jenkins automatically detects the change (Poll SCM).
 3. Jenkins pulls the latest code from the repository.
 4. Jenkins builds a Docker image using the `Dockerfile`.
 5. Jenkins pushes the tagged image to Docker Hub.
